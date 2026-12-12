@@ -15,14 +15,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=F2F2F2&background=00000000&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=F2F2F2&background=00000000&center=true&vCenter=true&width=1000&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=1000&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
     />
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=1000&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
       alt="Emmanuel Aro — Full-Stack & Systems Software Engineer · Distributed Systems, Cloud & AI Engineering"
     />
   </picture>
