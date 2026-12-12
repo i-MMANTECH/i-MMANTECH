@@ -15,15 +15,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=F2F2F2&background=00000000&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Software+Engineering+Nerd;Systems.+Platforms.+Applied+AI.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=F2F2F2&background=00000000&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Software+Engineering+Nerd;Systems.+Platforms.+Applied+AI.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
     />
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Software+Engineering+Nerd;Systems.+Platforms.+Applied+AI.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
-      alt="Emmanuel Aro — Software Engineering Nerd · Systems. Platforms. Applied AI."
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=0B0B0C&background=FFFFFF00&center=true&vCenter=true&width=780&lines=Emmanuel+Aro+%E2%80%94+Full-Stack+%26+Systems+Software+Engineer;Distributed+Systems.+Cloud.+AI+Engineering.;Django+Ninja+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Shipping+production-grade+software."
+      alt="Emmanuel Aro — Full-Stack & Systems Software Engineer · Distributed Systems, Cloud & AI Engineering"
     />
   </picture>
 </a>
@@ -33,7 +33,7 @@
 <!-- Status badges — dark graphite reads correctly on both themes -->
 <p>
   <img src="https://img.shields.io/badge/LOCATION-LAGOS%2C%20NG-0B0B0C?style=flat-square&labelColor=0B0B0C&color=0B0B0C" alt="Location" />
-  <img src="https://img.shields.io/badge/ROLE-FULL%20STACK%20%2B%20AI%2FML-1E1E20?style=flat-square&labelColor=0B0B0C&color=1E1E20" alt="Role" />
+  <img src="https://img.shields.io/badge/ROLE-FULL--STACK%20%26%20SYSTEMS-1E1E20?style=flat-square&labelColor=0B0B0C&color=1E1E20" alt="Engineering focus" />
   <img src="https://img.shields.io/badge/STATUS-SHIPPING-2F2F33?style=flat-square&labelColor=0B0B0C&color=2F2F33" alt="Status" />
   <img src="https://img.shields.io/badge/OPEN%20TO-SENIOR%20ROLES-4A4A50?style=flat-square&labelColor=0B0B0C&color=4A4A50" alt="Open to" />
 </p>
@@ -51,7 +51,7 @@
 
 ## // about
 
-I'm a **Software Engineering Nerd** — obsessive about the craft of building scalable, production-grade platforms at the intersection of web systems and applied machine learning. I operate end-to-end as a Full Stack Software Engineer across **Django Ninja** on the backend and **Next.js (App Router) + TypeScript** on the frontend, with a discipline built around strict typing, containerized delivery, and measurable system outcomes. I care about defensible API surfaces, decoupled architecture, and infrastructure that holds under load.
+I'm a **Full-Stack & Systems Software Engineer** working across distributed systems, cloud platforms, and AI engineering. I like understanding a product end to end: the APIs and data underneath, the interface people use, and the deployment path that keeps it reliable. Over 6+ years, I've shipped software with international teams. I'm currently a Full Stack Web Developer at Geoinfotech, building geospatial products and supporting production releases. Alongside that role, I continue building at Boxonia Blueprint and support FOABOD Global's website and digital operations. I also build for global hackathons; Triage is my project for the Google Cloud Rapid Agent Hackathon.
 
 ---
 
@@ -245,6 +245,54 @@ High-throughput team-management platform with strict typed API contracts and har
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [PropInsight →](https://www.propinsight.africa/)
+Modernized the geospatial property platform's frontend from Vite to Next.js; supported production deployment, release fixes, and GIS data updates at Geoinfotech.
+**Next.js · React · GIS · Production delivery**
+
+</td>
+<td width="50%" valign="top">
+
+### [Election Dashboard →](https://electview.com/)
+Decoupled the public dashboard frontend for deployment, resolved production and data-loading issues, and improved the public and admin mobile experience.
+**Web platforms · Deployment · Responsive UI**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [CrimeIntel360 →](https://crimeintel360.com/)
+Worked on API validation and request safeguards, error handling, deployment readiness, and a responsive dashboard experience.
+**APIs · Security controls · Production readiness**
+
+</td>
+<td width="50%" valign="top">
+
+### [Triage — Google Cloud Rapid Agent Hackathon →](https://github.com/i-MMANTECH/triage-agent)
+Autonomous on-call SRE agent built for the Dynatrace track. Investigates incidents, proposes actions for human approval, executes approved remediations, and checks for recovery.
+**Google ADK · Gemini · Dynatrace MCP · Cloud Run**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Geod — Sovereign AI Workspace →](https://geod-psi.vercel.app/)
+Real-time collaboration workspace with AI workflows, multimodal tools, and a sandboxed code runtime.
+**Next.js · TypeScript · WebRTC · AI systems**
+
+</td>
+<td width="50%" valign="top">
+
+### [FOABOD Global →](https://foabod.com/)
+Built the company's website and online presence from the ground up; set up its domain, digital workspaces, and workflows, and continue handling requested updates.
+**Website · Domain setup · Digital operations**
+
+</td>
+</tr>
 </table>
 
 > 🛠️ **More on GitHub** — Django REST APIs, React movie apps, full-stack dApp wallet connectors, computer-vision experiments, and the legacy CYBERBUDDIES / Bincom client work. [Browse all repos →](https://github.com/i-MMANTECH?tab=repositories)
@@ -253,11 +301,11 @@ High-throughput team-management platform with strict typed API contracts and har
 
 ## // currently
 
-- **Engineering** → `Nativetalk Ticketing`, `TaskForge Pro`, and the `omnichannel-crm` service at Tech4mation (NativeTalk).
-- **Building** → `Boxonia Blueprint` — global film-production digital ecosystem with talent-booking layer.
-- **Researching** → applied ML for endpoint security (hybrid DL malware detection) + NLP for low-resource languages (English ↔ Yoruba).
-- **Hardening** → containerized delivery, typed API contracts, and production observability.
-- **Open to** → senior / staff engineering conversations and collaboration on high-leverage AI/ML work.
+- **Engineering** → Geoinfotech's geospatial products, including PropInsight, the Election Dashboard, and CrimeIntel360.
+- **Building** → Boxonia Blueprint's platform and FOABOD Global's digital presence; maintaining and updating both as needed.
+- **Hackathons** → Triage, an on-call SRE agent for the Google Cloud Rapid Agent Hackathon (Dynatrace track).
+- **Systems work** → distributed services, cloud delivery, typed APIs, production troubleshooting, and AI engineering.
+- **Open to** → senior engineering roles and collaboration worldwide.
 
 ---
 
